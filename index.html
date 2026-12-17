@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="To-Do List Life Dashboard - Kelola tugas harian, timer Pomodoro, dan akses cepat ke situs favorit">
+    <title>Life Dashboard - Your Daily Companion</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="dashboard-container">
+        
+        <!-- Clock & Greeting Card -->
+        <div class="card greeting-card">
+            <div class="time-display" id="timeDisplay">00:00:00</div>
+            <div class="date-display" id="dateDisplay">Loading...</div>
+            <div class="greeting" id="greeting">Good Morning</div>
+        </div>
+
+        <!-- Two Column Layout -->
+        <div class="two-column">
+            
+            <!-- Focus Timer Card -->
+            <div class="card timer-card">
+                <h2 class="card-title">Focus Timer</h2>
+                <div class="timer-display" id="timerDisplay">25:00</div>
+                <div class="timer-controls">
+                    <button class="btn btn-start" id="startBtn">Start</button>
+                    <button class="btn btn-stop" id="stopBtn">Stop</button>
+                    <button class="btn btn-reset" id="resetBtn">Reset</button>
+                </div>
+            </div>
+
+            <!-- Tasks Card -->
+            <div class="card tasks-card">
+                <h2 class="card-title">Tasks</h2>
+                <div class="todo-input-container">
+                    <input 
+                        type="text" 
+                        class="todo-input" 
+                        id="todoInput" 
+                        placeholder="Add a new task..."
+                        aria-label="New task input"
+                    >
+                    <button class="btn btn-add" id="addTaskBtn">Add</button>
+                </div>
+                <div class="todo-list" id="todoList">
+                    <!-- Tasks will be rendered here dynamically -->
+                </div>
+                <div class="empty-state hidden" id="emptyState">
+                    <p>No tasks yet. Add one to get started! 📝</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Quick Links Card -->
+        <div class="card links-card">
+            <h2 class="card-title">Quick Links</h2>
+            
+            <!-- Add Link Form -->
+            <div class="add-link-form" id="addLinkForm">
+                <div class="form-row">
+                    <input 
+                        type="text" 
+                        class="form-input" 
+                        id="linkNameInput" 
+                        placeholder="Link name"
+                        aria-label="Link name"
+                    >
+                    <input 
+                        type="url" 
+                        class="form-input" 
+                        id="linkUrlInput" 
+                        placeholder="URL"
+                        aria-label="Link URL"
+                    >
+                    <button class="btn btn-add-link" id="saveLinkBtn">Add Link</button>
+                </div>
+            </div>
+
+            <!-- Links Container -->
+            <div class="links-container" id="linksContainer">
+                <!-- Links will be rendered here dynamically -->
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
